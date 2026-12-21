@@ -59,3 +59,9 @@ Public GitHub data, refreshed daily. Language shares describe repository code, n
 Bring a concrete problem, a rough idea, or something you tried that didn't work.
 
 [Start with a project issue](https://github.com/nefr0/agent-console/issues) · [Explore all repositories](https://github.com/nefr0?tab=repositories)
+
+## License
+
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
+Licensed under [MITNC-1.0](LICENSE) (MIT + NO CLAUDE License).
